@@ -1,0 +1,12 @@
+[Li Hua]: Good morning team, today we have 12 deliveries scheduled for downtown Islamabad
+[Ahmed Khan]: I'll handle the Sector F-6 and F-7 routes, got the croissants and baguettes loaded
+[Li Hua]: Perfect. Fatima, can you take the Blue Area orders? They want the birthday cake by 2 PM
+[Fatima Riaz]: On it! I have the chocolate cake and the 50 cupcakes for National Bank office
+[Ahmed Khan]: Heads up - traffic jam near Jinnah Avenue, might be 20 minutes late to F-7
+[Li Hua]: Noted. Usman, how's the Bahria Town delivery going?
+[Usman Ali]: Just delivered the wedding cake to Mr. Raza's house in Bahria Phase 4. All good!
+[Fatima Riaz]: Blue Area delivery complete. National Bank loved the cupcakes. Moving to Melody Market
+[Li Hua]: Great work everyone. Remember we have the Marriott Hotel order for 200 pastries tomorrow
+[Ahmed Khan]: F-6 delivery done. The Danish pastries for Kohsar Market cafe went perfectly
+[Usman Ali]: Back at the bakery. Should I start prepping for tomorrow's Marriott order?
+[Li Hua]: Yes please. We need 100 croissants, 50 muffins, and 50 Danish pastries for Marriott

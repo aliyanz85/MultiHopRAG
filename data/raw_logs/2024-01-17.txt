@@ -1,0 +1,14 @@
+[Li Hua]: Team update - Serena Hotel wants 300 pastries for their conference on Friday
+[Usman Ali]: That's huge! What's the breakdown?
+[Li Hua]: 150 croissants, 80 muffins, 40 Danish pastries, and 30 chocolate eclairs
+[Fatima Riaz]: We might need extra butter and flour for that volume. Should I call our supplier?
+[Li Hua]: Yes, contact Punjab Flour Mills and ask for express delivery of 50kg flour
+[Ahmed Khan]: I had a problem yesterday - the van's AC broke down. Cream pastries got soft during the Sector I-8 delivery
+[Li Hua]: Oh no! Was the customer upset?
+[Ahmed Khan]: Mrs. Malik in I-8 wasn't happy. I offered her a 20% discount on next order
+[Li Hua]: Good call. Get the van AC fixed today at Malik Motors in Industrial Area
+[Usman Ali]: I can cover Ahmed's routes while his van is in the shop
+[Fatima Riaz]: Punjab Flour Mills confirmed - 50kg flour arriving tomorrow morning at 6 AM
+[Li Hua]: Perfect. Also, the oven in Section B needs repair. Temperature is inconsistent
+[Usman Ali]: I noticed that too. The brownies came out uneven yesterday
+[Ahmed Khan]: My van will be ready by evening. Malik Motors said it's just a refrigerant refill
