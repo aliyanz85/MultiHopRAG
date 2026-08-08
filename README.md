@@ -1,5 +1,16 @@
 # MultiHopRAG: A Hybrid Retrieval-Generation Approach to Minimize Hallucinations
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)
+![License](https://img.shields.io/badge/License-Academic-green)
+![FAISS](https://img.shields.io/badge/FAISS-1.7.4-orange?logo=meta&logoColor=white)
+![spaCy](https://img.shields.io/badge/spaCy-3.7.4-09a3d5?logo=spacy&logoColor=white)
+![NetworkX](https://img.shields.io/badge/NetworkX-3.3-yellow)
+![Streamlit](https://img.shields.io/badge/Streamlit-1.28-red?logo=streamlit&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google%20Gemini-2.0%20Flash-4285F4?logo=google&logoColor=white)
+![Sentence Transformers](https://img.shields.io/badge/Sentence--Transformers-2.7-blueviolet)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+![Institution](https://img.shields.io/badge/FAST--NUCES-Islamabad-darkblue)
+
 A novel framework that integrates heterogeneous knowledge graph indexing with iterative chain-of-retrieval mechanisms to enhance multi-hop question answering on conversational logs. This system addresses the fundamental limitations of traditional single-step RAG architectures by combining dense vector retrieval, graph-based entity discovery, and LLM-driven query refinement.
 
 ---
